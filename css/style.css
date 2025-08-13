@@ -1,0 +1,389 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+html,
+body {
+    background-color: rgb(251, 253, 254);
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.section1,
+.section2,
+.section3 {
+    padding-top: 180px;
+    scroll-margin-top: -70px;
+}
+
+
+/* Navbar Begins */
+
+.navbar {
+    background-color: rgb(251, 253, 254);
+    width: auto;
+    height: 100px;
+    margin-bottom: 100px;
+}
+
+.nav-item a {
+    color: black;
+}
+
+.nav-item a:hover {
+    color: darkgrey;
+}
+
+
+/* Navbar Ends */
+
+
+/* Section1 Begins */
+
+.section1 {
+    margin-top: -95px;
+    width: auto;
+    height: 550px;
+}
+
+.section1 img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.section1-paragraph1 {
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.section1-paragraph1 span {
+    display: inline;
+    padding: 0.1em;
+    background-color: rgb(206, 171, 147);
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.section1-paragraph2 {
+    font-size: 25px;
+}
+
+.section1-slideshow-container {
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.section1-slideshow-slides {
+    display: none;
+    transition: transform 0.3s;
+}
+
+.section1-slideshow-slides:hover {
+    transform: scale(1.01);
+}
+
+.section1-slideshow-slides img {
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+}
+
+.fade {
+    -webkit-animation-name: fade;
+    -webkit-animation-duration: 3.5s;
+    animation-name: fade;
+    animation-duration: 3.5s;
+}
+
+#dot-div {
+    margin-top: 10px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active-dot {
+    background-color: #717171;
+}
+
+@-webkit-keyframes fade {
+    from {
+        opacity: .4
+    }
+    to {
+        opacity: 1
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+    to {
+        opacity: 1
+    }
+}
+
+
+/* Section1 Ends */
+
+
+/* Section2 Begins */
+
+.section2 {
+    width: auto;
+    height: 550px;
+}
+
+.section2-paragraph1 {
+    font-size: 40px;
+    font-weight: 500;
+    text-align: right;
+}
+
+.section2-paragraph1 span {
+    display: inline;
+    padding: 0.1em;
+    background-color: rgb(206, 171, 147);
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.section2-paragraph2 {
+    font-size: 25px;
+    text-align: right;
+}
+
+.service-item {
+    transition: transform 0.3s;
+}
+
+.service-item:hover {
+    transform: scale(1.01);
+}
+
+.service-item img {
+    width: 300px;
+    height: 120px;
+}
+
+
+/* Section2 Ends */
+
+
+/* Section3 Begins */
+
+.section3 {
+    width: auto;
+    height: 500px;
+    margin-bottom: 110px;
+}
+
+.section3-paragraph1 {
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.section3-paragraph1 span {
+    display: inline;
+    padding: 0.1em;
+    background-color: rgb(206, 171, 147);
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.section3-paragraph2 {
+    font-size: 20px;
+}
+
+.section3-paragraph2 span {
+    font-size: 15px;
+}
+
+.section3-map {
+    transition: transform 0.3s;
+}
+
+.section3-map:hover {
+    transform: scale(1.01);
+}
+
+
+/* Section3 Ends */
+
+
+/* Section4 Begins */
+
+.section4 {
+    width: auto;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f1f1e7;
+}
+
+.section4 .btn {
+    background-color: rgb(206, 171, 147);
+    color: white;
+    border: rgb(206, 171, 147);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.section4 img {
+    width: 25px;
+    height: auto;
+}
+
+.section4 .btn:hover {
+    transform: scale(1.01);
+}
+
+.section4-content1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Section4 Ends */
+
+
+/* Footer Begins */
+
+.section5 {
+    width: auto;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    background-color: black;
+    color: whitesmoke;
+}
+
+.footer-icons span {
+    padding-right: 8px;
+}
+
+.footer-icons img {
+    width: 22px;
+    height: auto;
+}
+
+.footer-design-text {
+    font-size: 13px;
+}
+
+
+/* Footer Ends */
+
+
+/* Media Queries Begins */
+
+@media (max-width: 767px) {
+    .section1,
+    .section2,
+    .section3 {
+        padding-top: 180px;
+        scroll-margin-top: -70px;
+    }
+    /* Navbar */
+    .navbar-collapse {
+        background-color: white;
+    }
+    /* Section1 */
+    .section1 {
+        margin-top: -95px;
+        width: 100%;
+        height: auto;
+    }
+    .section1-paragraph1 {
+        font-size: 30px;
+        font-weight: 500;
+        padding-left: 10px;
+    }
+    .section1-paragraph2 {
+        font-size: 18px;
+        padding-left: 10px;
+    }
+    #dot-div {
+        padding-bottom: 10px;
+    }
+    .section1-slideshow-slides img {
+        max-width: 100%;
+        height: 350px;
+    }
+    /* Section2 */
+    .section2 {
+        margin-top: -195px;
+        width: 100%;
+        height: auto;
+    }
+    .section2-paragraph1 {
+        font-size: 30px;
+        font-weight: 500;
+        padding-left: 10px;
+        text-align: left;
+    }
+    .section2-paragraph2 {
+        font-size: 18px;
+        padding-left: 10px;
+        text-align: left;
+    }
+    .service-item {
+        padding-left: 10px;
+    }
+    .service-item img {
+        width: 200px;
+        height: 120px;
+    }
+    /* Section3 */
+    .section3 {
+        margin-top: -195px;
+        width: 100%;
+        height: auto;
+    }
+    .section3-paragraph1 {
+        font-size: 30px;
+        font-weight: 500;
+    }
+    .section3-paragraph2 {
+        font-size: 18px;
+    }
+    .section3-paragraph2 span {
+        font-size: 15px;
+    }
+    .section3-map {
+        padding-bottom: 10px;
+    }
+    .section3-map iframe {
+        width: 100%;
+        height: 350px;
+    }
+    /* Section4 */
+    .section4 {
+        margin-top: -135px;
+        width: 100%;
+        height: 160px;
+        text-align: center;
+    }
+}
+
+
+/* Media Queries Ends */
